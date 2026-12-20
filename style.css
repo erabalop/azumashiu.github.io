@@ -314,6 +314,21 @@ body {
  transform: translateY(-3px);
 }
 
+.gift-buttons {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 12px;
+ margin-top: 30px;
+}
+
+.gift-button {
+ width: min(100%, 280px);
+ justify-content: space-between;
+ margin-top: 0;
+}
+
+
 /* GIFT MESSAGE */
 .gift-message {
  margin-top: 25px;
